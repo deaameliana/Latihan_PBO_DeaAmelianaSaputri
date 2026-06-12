@@ -30,12 +30,11 @@ class TiketIMAX extends Tiket
 
     public function hitungTotalHarga()
     {
-        return $this->hargaDasarTiket + 25000;
+        return ($this->jumlah_kursi * $this->hargaDasarTiket) + 35000;
     }
 
     public function tampilkanInfoFasilitas()
     {
-        return "ID Kacamata 3D: {$this->kacamata3dId}, Efek Gerak: {$this->efekGerakFitur}";
+        return "ID Kacamata 3D: $this->kacamata3dId, Efek Gerak: $this->efekGerakFitur";
     }
 }
-?>

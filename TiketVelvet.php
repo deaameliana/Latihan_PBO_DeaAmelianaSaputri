@@ -30,12 +30,11 @@ class TiketVelvet extends Tiket
 
     public function hitungTotalHarga()
     {
-        return $this->hargaDasarTiket + 50000;
+        return ($this->jumlah_kursi * $this->hargaDasarTiket) * 1.50;
     }
 
     public function tampilkanInfoFasilitas()
     {
-        return "Paket: {$this->bantalSelimutPack}, Butler: {$this->layananButler}";
+        return "Paket: $this->bantalSelimutPack, Butler: $this->layananButler";
     }
 }
-?>

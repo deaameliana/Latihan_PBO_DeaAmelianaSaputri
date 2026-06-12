@@ -30,12 +30,11 @@ class TiketReguler extends Tiket
 
     public function hitungTotalHarga()
     {
-        return $this->hargaDasarTiket;
+        return $this->jumlah_kursi * $this->hargaDasarTiket;
     }
 
     public function tampilkanInfoFasilitas()
     {
-        return "Tipe Audio: {$this->tipeAudio}, Lokasi Baris: {$this->lokasiBaris}";
+        return "Tipe Audio: $this->tipeAudio, Lokasi Baris: $this->lokasiBaris";
     }
 }
-?>
